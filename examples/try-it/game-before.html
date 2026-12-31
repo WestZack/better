@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html><head><title>Slime Cave</title></head>
+<body>
+<h1>Slime Cave</h1>
+<p>Arrow keys to move, space to swing sword. Kill all the slimes to go to the next room.</p>
+<canvas id="c" width="640" height="400" style="border:1px solid black"></canvas>
+<p id="info"></p>
+<script>
+var c=document.getElementById("c"),x=c.getContext("2d");
+var keys={};
+document.onkeydown=function(e){keys[e.key]=true;if(e.key==" ")e.preventDefault();};
+document.onkeyup=function(e){keys[e.key]=false;};
+var player={x:300,y:200,hp:5,dir:"right",swing:0,hurt:0};
+var room=1,score=0,slimes=[],hearts=[],over=false;
+function newRoom(){
+  slimes=[];
+  for(var i=0;i<room+2;i++){
+    slimes.push({x:Math.random()<0.5?40:580,y:40+Math.random()*320,hp:room>4?3:2,big:false});
+  }
+  if(room%5==0)slimes.push({x:580,y:200,hp:12,big:true});
+}
+newRoom();
+function update(){
+  if(over){if(keys["r"]){player={x:300,y:200,hp:5,dir:"right",swing:0,hurt:0};room=1;score=0;over=false;newRoom();}return;}
+  if(keys["ArrowLeft"]){player.x-=3;player.dir="left";}
+  if(keys["ArrowRight"]){player.x+=3;player.dir="right";}
+  if(keys["ArrowUp"]){player.y-=3;player.dir="up";}
+  if(keys["ArrowDown"]){player.y+=3;player.dir="down";}
+  player.x=Math.max(0,Math.min(610,player.x));player.y=Math.max(0,Math.min(370,player.y));
+  if(player.swing>0)player.swing--;
+  if(player.hurt>0)player.hurt--;
+  if(keys[" "]&&player.swing==0){
+    player.swing=20;
+    var sx=player.x,sy=player.y;
+    if(player.dir=="left")sx-=35;if(player.dir=="right")sx+=35;
+    if(player.dir=="up")sy-=35;if(player.dir=="down")sy+=35;
+    slimes.forEach(function(s){
+      var r=s.big?60:30;
+      if(Math.abs(s.x-sx)<r+5&&Math.abs(s.y-sy)<r+5)s.hp--;
+    });
+    slimes=slimes.filter(function(s){
+      if(s.hp<=0){score+=s.big?100:10;if(Math.random()<0.2)hearts.push({x:s.x,y:s.y});return false;}
+      return true;
+    });
+  }
+  slimes.forEach(function(s){
+    var sp=s.big?0.8:1.2;
+    if(s.x<player.x)s.x+=sp;else s.x-=sp;
+    if(s.y<player.y)s.y+=sp;else s.y-=sp;
+    if(Math.abs(s.x-player.x)<25&&Math.abs(s.y-player.y)<25&&player.hurt==0){player.hp--;player.hurt=60;if(player.hp<=0)over=true;}
+  });
+  hearts=hearts.filter(function(h){
+    if(Math.abs(h.x-player.x)<25&&Math.abs(h.y-player.y)<25){player.hp=Math.min(5,player.hp+1);return false;}
+    return true;
+  });
+  if(slimes.length==0){room++;newRoom();}
+}
+function draw(){
+  x.fillStyle="#dddddd";x.fillRect(0,0,640,400);
+  hearts.forEach(function(h){x.fillStyle="red";x.fillRect(h.x+10,h.y+10,10,10);});
+  slimes.forEach(function(s){x.fillStyle=s.big?"darkgreen":"green";var r=s.big?60:30;x.fillRect(s.x,s.y,r,r);});
+  x.fillStyle="blue";x.fillRect(player.x,player.y,30,30);
+  if(player.swing>10){
+    x.fillStyle="gray";
+    if(player.dir=="left")x.fillRect(player.x-35,player.y+10,35,8);
+    if(player.dir=="right")x.fillRect(player.x+30,player.y+10,35,8);
+    if(player.dir=="up")x.fillRect(player.x+10,player.y-35,8,35);
+    if(player.dir=="down")x.fillRect(player.x+10,player.y+30,8,35);
+  }
+  document.getElementById("info").innerHTML="HP: "+player.hp+" Room: "+room+" Score: "+score;
+  if(over){x.fillStyle="black";x.font="30px Arial";x.fillText("GAME OVER press R",180,200);}
+}
+setInterval(function(){update();draw();},1000/60);
+</script>
+</body></html>

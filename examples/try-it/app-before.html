@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width"><title>Bill Splitter</title><style>body{font-family:Arial;margin:12px;background:#fff}input{margin:3px}table{border-collapse:collapse;margin-top:8px}td,th{border:1px solid #999;padding:4px;font-size:13px}button{margin:3px}</style></head><body>
+<h2>Trip Bill Splitter</h2>
+<p>Add who paid for what and then click calculate.</p>
+<div>Person: <input id="n"> <button onclick="addP()">Add person</button></div>
+<div id="people"></div>
+<div>What: <input id="w"> Amount: <input id="a" size="6"> Paid by: <select id="p"></select> <button onclick="addE()">Add expense</button></div>
+<table id="t"></table>
+<button onclick="calc()">Calculate</button>
+<pre id="out"></pre>
+<script>
+var people=["Sam","Jo","Priya","Leo"],ex=[["Cabin",480,"Sam"],["Groceries",126.4,"Jo"],["Gas",62,"Leo"],["Pizza night",74.5,"Priya"],["Kayaks",120,"Sam"]];
+function draw(){
+ document.getElementById("people").innerHTML="People: "+people.join(", ");
+ document.getElementById("p").innerHTML=people.map(function(x){return "<option>"+x+"</option>"}).join("");
+ document.getElementById("t").innerHTML="<tr><th>What</th><th>Amount</th><th>Paid by</th><th></th></tr>"+ex.map(function(e,i){return "<tr><td>"+e[0]+"</td><td>"+e[1]+"</td><td>"+e[2]+"</td><td><button onclick='ex.splice("+i+",1);draw()'>Delete</button></td></tr>"}).join("");
+}
+function addP(){var v=document.getElementById("n").value;if(v)people.push(v);document.getElementById("n").value="";draw();}
+function addE(){var w=document.getElementById("w").value,a=parseFloat(document.getElementById("a").value);if(!w||isNaN(a)){alert("Invalid input");return;}ex.push([w,a,document.getElementById("p").value]);draw();}
+function calc(){
+ var tot=0,paid={};people.forEach(function(p){paid[p]=0});ex.forEach(function(e){tot+=e[1];paid[e[2]]+=e[1]});
+ var share=tot/people.length,bal=people.map(function(p){return [p,paid[p]-share]}),s="Total: "+tot+"\nEach: "+share+"\n";
+ bal.sort(function(a,b){return a[1]-b[1]});var i=0,j=bal.length-1;
+ while(i<j){var m=Math.min(-bal[i][1],bal[j][1]);if(m>0.005)s+=bal[i][0]+" owes "+bal[j][0]+" "+m+"\n";bal[i][1]+=m;bal[j][1]-=m;if(Math.abs(bal[i][1])<0.005)i++;else j--;}
+ document.getElementById("out").innerText=s;
+}
+draw();
+</script></body></html>
