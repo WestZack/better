@@ -77,6 +77,7 @@ Read the page for this kind of thing before you go on. It has the decisions, the
 
 - Picture, photo, AI image, logo look, thumbnail: `references/pictures.md`
 - AI video: `references/video.md` (and `pictures.md` for the look of a shot)
+- A video that's already filmed or cut, such as a reel, vlog or ad: `references/editing.md`
 - Website, landing page, app screen: `references/websites.md`
 - Slide or deck: `references/slides.md`
 - Email, post, message, bio, essay, script: `references/writing.md`

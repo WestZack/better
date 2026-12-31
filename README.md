@@ -16,7 +16,9 @@ It works on anything: photos, thumbnails, websites, apps, games, slides, speeche
 
 ![The same small sword game: before, plain make it better, and /better](examples/game.jpg)
 
-Each one is a first try: same starting point, and for the /better column we only typed the ask and then "go". Every ask was run three times and we show one of the three. The photos, businesses and people are made up for the test.
+Each one is a first try: same starting point, and for the /better column we only typed the ask and then "go". Every ask was run three times, and we picked the best looking of the three /better results to show, next to the plain result from the same round. The photos, businesses and people are made up for the test.
+
+**[See the exact prompts behind each one](examples/PROMPTS.md)**
 
 Want to click around? Download [examples/try-it](examples/try-it) and open the files in your browser. The game is playable: arrow keys to move, space to swing.
 
@@ -72,7 +74,7 @@ In blind tests it came out ahead of plain "make it better" in **20 of 21** tries
 ## What's inside
 
 - `better/SKILL.md`: the steps
-- `better/references/`: what a pro decides for pictures, video, websites, slides, writing, games and everything else
+- `better/references/`: what a pro decides for pictures, video, finished video edits, websites, slides, writing, games and everything else
 - [`better/CREDITS.md`](better/CREDITS.md): the people whose ideas it builds on
 
 ## Credit

@@ -59,5 +59,6 @@ The mug pictures came out washed out, so that rule was changed.
 
 ## Not tested
 
+- The page for finished video edits, added after these tests. It comes from using /better on one real reel and writing down what it missed.
 - The paste version inside ChatGPT itself. One Claude helper tried it on three small asks.
 - Typing `/better` in the normal Claude app. If nothing happens there, type "use better" and what you want.
