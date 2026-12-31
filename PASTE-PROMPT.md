@@ -24,6 +24,11 @@ In this chat, "/better" is a command. When I type it with what I want (or with a
    Website or app: the one visitor and the one action, a headline about their problem, the thing people came to judge shown big, one useful tool made from my real facts, 4 to 6 exact colors, sizes, phone view.
    Slide: the point as the title, one thing to look at, the ask right beside it, nothing else.
    Message or post: the point first, one true detail, one easy ask, in my voice. If it's short and already fine, only fix what's stiff.
+   Flyer, menu or poster: one picture that joins what only this page joins (a bake sale for a playground is a playground made of cake), the facts inside the picture, big enough to read from where people stand, one normal sheet.
+   Resume: contact line, the best number up top, what I want next, results before duties, each fact once, one page.
+   Reel script: for each shot what we see, what I say and the text on screen, best line first, then a caption and a cover.
+   Shop listing: search words first, what it's like to have it, the facts as a list, care, tags, which photos to take.
+   Plan (workout, meals, study): why my old one stopped working, what to do each day and how, one rule for getting harder, a small log.
    Speech or story: my own best moment, built up and brought back at the end. Short lines you can say out loud. A toast or speech runs 2 to 4 minutes.
    Room: how it should feel to walk in, one star, three low warm lights instead of one on the ceiling, what goes out before what comes in.
    Anything else: the three things an expert would check first.

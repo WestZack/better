@@ -4,7 +4,7 @@
 
 "Make it better" gives you the average, because the AI has to guess everything you left out. /better makes those decisions the way a pro would, and tells you the words for them so you can ask for it yourself next time.
 
-It works on anything: photos, thumbnails, websites, apps, games, slides, speeches, AI pictures, AI video, your living room.
+It works on anything: photos, thumbnails, websites, apps, games, flyers, menus, slides, speeches, video scripts, shop listings, AI pictures, AI video, your living room.
 
 ![The same trip bill app: before, plain make it better, and /better](examples/app.jpg)
 
@@ -16,7 +16,9 @@ It works on anything: photos, thumbnails, websites, apps, games, slides, speeche
 
 ![The same small sword game: before, plain make it better, and /better](examples/game.jpg)
 
-Each one is a first try: same starting point, and for the /better column we only typed the ask and then "go". Every ask was run three times, and we picked the best looking of the three /better results to show, next to the plain result from the same round. The photos, businesses and people are made up for the test.
+![A bake sale flyer and a restaurant menu: before, plain make it better, and /better](examples/flyer-menu.jpg)
+
+Each one is a first try: same starting point, and for the /better column we only typed the ask and then "go". Every ask was run three times (the flyer and menu twice), and we picked the best looking /better result to show, next to the plain result from the same round. The photos, businesses and people are made up for the test.
 
 **[See the exact prompts behind each one](examples/PROMPTS.md)**
 
@@ -27,8 +29,8 @@ Want to click around? Download [examples/try-it](examples/try-it) and open the f
 ### Claude app or claude.ai
 
 1. **[Download better.zip](https://github.com/WestZack/better/raw/main/better.zip)**. Don't unzip it.
-2. In Claude, open **Customize**, then **Skills**.
-3. Click **+**, then **Create skill**, then **Upload a skill**, and pick the zip. If you don't see it, turn on code execution in Settings first.
+2. In Claude, click **Plugins** in the sidebar (or go to [claude.ai/plugins](https://claude.ai/plugins)), then **Add**, then **Upload plugin**, and pick the zip.
+3. Still see **Customize** in your sidebar instead? Go to **Customize**, **Skills**, **+**, **Create skill**, **Upload a skill**. If uploading isn't there at all, turn on code execution in Settings first.
 4. Start a new chat and type `/better` and what you want. If the slash doesn't do anything, type "use better" instead.
 
 ### Claude Code
@@ -67,14 +69,14 @@ More to try:
 
 ## Is it actually better?
 
-In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too. After those tests we also changed some rules, because it sometimes tidied so hard that a photo or a message lost its warmth. The new rules haven't been judged yet.
+In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too. On six more everyday things (a flyer, a menu, a resume, a workout plan, a video script and a shop listing) it won everything except the resume, where plain is just as good or better. After the first tests we also changed some rules, because it sometimes tidied so hard that a photo or a message lost its warmth. Those photo and email rules haven't been judged yet.
 
 **[All the results, losses included](RESULTS.md)**
 
 ## What's inside
 
 - `better/SKILL.md`: the steps
-- `better/references/`: what a pro decides for pictures, video, finished video edits, websites, slides, writing, games and everything else
+- `better/references/`: what a pro decides for pictures, video, finished video edits, websites, slides, flyers and menus, writing, games and everything else
 - [`better/CREDITS.md`](better/CREDITS.md): the people whose ideas it builds on
 
 ## Credit

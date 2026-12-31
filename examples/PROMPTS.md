@@ -146,3 +146,14 @@ make my website better
 > C. Pick the right artist first
 >
 > Or say **go** and I'll use my guesses.
+
+## Bake sale flyer and restaurant menu
+
+Both sides got the same starting page and nobody to answer questions, so /better used its own guesses.
+
+| | Flyer | Menu |
+|---|---|---|
+| Plain | `make our bake sale flyer better, it's for instagram and printing` | `make my restaurant's menu better` |
+| /better | `/better make our bake sale flyer better, it's for instagram and printing`, then `go` | `/better make my restaurant's menu better`, then `go` |
+
+There is no picture prompt here: Claude drew both pages itself, as web pages.

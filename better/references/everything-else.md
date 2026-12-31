@@ -53,4 +53,5 @@ What people in the trade look at first, as a start:
 | Song | The first line, the hook and when it arrives, one surprise | Every line says the feeling, nothing you can see |
 | Spreadsheet | The answer at the top, inputs apart from sums, units in the headings | Everything the same size, numbers typed into formulas |
 | App | The one thing people do daily, and how many taps it takes. Then the messy real case: someone left out, a mistake to undo, a change after it was settled | A menu for everything, no state for empty, loading or error, a feature that breaks when the numbers change |
+| Workout, meal, study or cleaning plan | Why the old one stopped working, in a line or two. What to do each day, with a short cue for how to do each thing. One rule for getting harder, with a worked example. What changes week by week, what to do on a bad day, and a small log to fill in that fits a phone | A bare list, or more days than they have |
 | Lesson | What can they do after? They try it within minutes | A long explanation first |

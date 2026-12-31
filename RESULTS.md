@@ -4,6 +4,25 @@ We gave the same starting point to an AI twice: once with a plain "make it bette
 
 **Please read this first:** the judges and the makers were all Claude, not people. The pictures were made with GPT Image 2.6. The starting photos and businesses were made up for the test. So this is a good sign, not proof. Try it on your own thing and see.
 
+## Everyday things (December 31, 2026, the newest)
+
+Two tries each, two Claude judges, names hidden. So each line is out of 4: how often /better was put ahead of plain "make it better".
+
+| What we made better | /better ahead of plain |
+|---|---|
+| Restaurant menu | **4 of 4** |
+| Workout plan | **4 of 4** |
+| Short video script | **4 of 4** |
+| Shop listing for a candle | **4 of 4** |
+| Bake sale flyer | **4 of 4** |
+| Resume | 1 of 4 |
+
+What we learned on the way:
+
+- We tried making the scripts and listings much shorter. Plain beat that version on both, so we put the useful parts back.
+- **Resumes:** plain is already good at them. Our first try repeated itself. The rule was changed once more after this test, and that change hasn't been judged.
+- The flyers were made with the rules from one step earlier. Workout plans and listings run long.
+
 ## The December 30, 2026 version
 
 First places out of 3, against plain "make it better" and the version of /better before this one:
@@ -59,7 +78,7 @@ The mug pictures came out washed out, so that rule was changed.
 
 ## Not tested
 
-- The newest rules, added after every test on this page: clear the mess but keep the warmth, the color and the place, and only touch short text lightly. Before that, /better could strip a photo of something for sale down to a blank wall, and some people will like the plain version more.
+- The rules for photos and short messages, added after those tests: clear the mess but keep the warmth, the color and the place, and only touch short text lightly. Before that, /better could strip a photo of something for sale down to a blank wall, and some people will like the plain version more.
 - The page for finished video edits, added after these tests. It comes from using /better on one real reel and writing down what it missed.
 - The paste version inside ChatGPT itself. One Claude helper tried it on three small asks.
 - Typing `/better` in the normal Claude app. If nothing happens there, type "use better" and what you want.
