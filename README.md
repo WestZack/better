@@ -69,7 +69,7 @@ More to try:
 
 ## Is it actually better?
 
-In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too. On six more everyday things (a flyer, a menu, a resume, a workout plan, a video script and a shop listing) it won everything except the resume, where plain is just as good or better. After the first tests we also changed some rules, because it sometimes tidied so hard that a photo or a message lost its warmth. Those photo and email rules haven't been judged yet.
+In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too. On six more everyday things (a flyer, a menu, a resume, a workout plan, a video script and a shop listing) it won everything except the resume. We changed the resume rules, and they won on two new resumes, mostly by a little. After the first tests we also changed some rules, because it sometimes tidied so hard that a photo or a message lost its warmth. Those photo and email rules haven't been judged yet.
 
 **[All the results, losses included](RESULTS.md)**
 

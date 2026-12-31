@@ -15,12 +15,13 @@ Two tries each, two Claude judges, names hidden. So each line is out of 4: how o
 | Short video script | **4 of 4** |
 | Shop listing for a candle | **4 of 4** |
 | Bake sale flyer | **4 of 4** |
-| Resume | 1 of 4 |
+| Resume, first rules | 1 of 4 |
+| Resume, new rules, two other people | **8 of 8**, 6 of them by a little |
 
 What we learned on the way:
 
 - We tried making the scripts and listings much shorter. Plain beat that version on both, so we put the useful parts back.
-- **Resumes:** plain is already good at them. Our first try repeated itself. The rule was changed once more after this test, and that change hasn't been judged.
+- **Resumes:** plain is already good at them. Our first try said the same things twice. The new rules say which job it's for, put the best number at the top and say what the person wants next. That "Applying for" line made ours easy to spot, so this test was less blind than the others. The judges also found small stretches in ours, like calling someone who ran an Instagram account its manager, so we added a line against that afterwards.
 - The flyers were made with the rules from one step earlier. Workout plans and listings run long.
 
 ## The December 30, 2026 version
