@@ -4,11 +4,11 @@ We gave the same starting point to an AI twice: once with a plain "make it bette
 
 **Please read this first:** the judges and the makers were all Claude, not people. The pictures were made with GPT Image 2.6. The starting photos and businesses were made up for the test. So this is a good sign, not proof. Try it on your own thing and see.
 
-## This version (December 30, 2026)
+## The December 30, 2026 version
 
 First places out of 3, against plain "make it better" and the version of /better before this one:
 
-| What we made better | Plain | Older /better | This /better |
+| What we made better | Plain | Older /better | December 30 /better |
 |---|---|---|---|
 | Phone app that splits a trip bill | 0 | 0 | **3** |
 | Small sword game | 0 | 0 | **3** |
@@ -19,7 +19,7 @@ First places out of 3, against plain "make it better" and the version of /better
 | YouTube thumbnail, from an idea only | 0 | **2** | 1 |
 | **All 21** | **1** | **3** | **17** |
 
-Compared only with plain "make it better", this version came out ahead in 20 of 21.
+Compared only with plain "make it better", that version came out ahead in 20 of 21.
 
 What the judges didn't like about the winners:
 
@@ -31,7 +31,7 @@ What the judges didn't like about the winners:
 
 After this round we added a line or two to the skill about the thumbnail, game and app problems. Those lines haven't been judged yet.
 
-## The first draft of this version lost
+## The first draft of that version lost
 
 Its results were tidy but thin. Plain "make it better" beat it 3 to 0 on the best man speech, and it won none of the tattoo websites or sword games. That's where "richer, not just tidier" in the skill comes from. It did win a fishing game picture 3 to 0, and its guess and questions were picked over the older version's 13 times out of 15.
 
@@ -59,6 +59,7 @@ The mug pictures came out washed out, so that rule was changed.
 
 ## Not tested
 
+- The newest rules, added after every test on this page: clear the mess but keep the warmth, the color and the place, and only touch short text lightly. Before that, /better could strip a photo of something for sale down to a blank wall, and some people will like the plain version more.
 - The page for finished video edits, added after these tests. It comes from using /better on one real reel and writing down what it missed.
 - The paste version inside ChatGPT itself. One Claude helper tried it on three small asks.
 - Typing `/better` in the normal Claude app. If nothing happens there, type "use better" and what you want.

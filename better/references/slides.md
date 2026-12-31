@@ -17,7 +17,8 @@
 - **Give a number a neighbour.** "41%" says nothing. "41%, up from 28% last spring" does. Only with figures they gave you. Do the sums again yourself.
 - **Say what you want.** If the slide is for a decision, the ask is on it, right beside the thing that proves it: how much, by when. What they get is bigger than what it costs: a giant price is what they'll argue about. The cost of doing nothing is readable from the back row too.
 - Sizes for a 1920 wide slide: title 56-72px, body 28-36, nothing under 24. For a big number, 200 and up.
-- Leave space empty. A slide that's 40% empty looks expensive.
+- **Leave space, but finish it.** Clear blocks hold a slide together: a chart in the brand's strong colour, the figures that changed as a neat list, old and new side by side, and the ask in a solid band of colour across the bottom. A few numbers floating on white look like a draft. Keep every fact that helps the case.
+- **Write the title in full:** the fact and what to do about it, such as "Half our no-shows never got a reminder. A text the day before would reach them." The reader should get it without looking further.
 - Offer the speaker notes: what was cut, as three or four sentences to say.
 
 ## What gives away a template slide

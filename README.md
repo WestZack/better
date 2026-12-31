@@ -67,7 +67,7 @@ More to try:
 
 ## Is it actually better?
 
-In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too.
+In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too. After those tests we also changed some rules, because it sometimes tidied so hard that a photo or a message lost its warmth. The new rules haven't been judged yet.
 
 **[All the results, losses included](RESULTS.md)**
 

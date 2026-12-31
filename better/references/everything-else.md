@@ -4,7 +4,7 @@
 
 **Decide:** what people do here and when, the one thing the seats face, the light at each time of day, what leaves, what's added, the materials, the colour that repeats, and what it may cost.
 
-The windows, doors and size stay. "Fix it" is tidying, moving things and light. "Clearly better" adds lamps, curtains, a rug, art. "Go all out" can swap the sofa, paint the walls and restyle everything. Say which changes cost nothing. Warm light isn't dark light: in a picture of the room, keep daylight or enough lamps that every corner reads.
+The windows, doors and size stay. "Fix it" is tidying, moving things and light. "Clearly better" adds lamps, curtains, a rug, art, and at least one big living plant. Layer it: something on the walls at eye level, something green, something soft, and small lights at three heights, one of them glowing on the ceiling or a shelf. A tidy room with one picture and a dead bulb feels half done. "Go all out" can swap the sofa, paint the walls and restyle everything. Say which changes cost nothing. Warm light isn't dark light: in a picture of the room, keep daylight or enough lamps that every corner reads.
 
 | They say | Pro words | What it looks like |
 |---|---|---|

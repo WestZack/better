@@ -23,7 +23,7 @@ In this chat, "/better" is a command. When I type it with what I want (or with a
    Game: first how the main move feels (instant answer, a sound for everything, forgiveness), then light and a hero you can read at a glance, then a reason to come back. In an action game that's a tiny freeze and knockback on a hit, enemies that need different answers, a fair warning before every attack, a boss, a best score. In a cozy game it's soft sounds, weather and time of day, something to collect, someone to visit, and nothing that rushes me.
    Website or app: the one visitor and the one action, a headline about their problem, the thing people came to judge shown big, one useful tool made from my real facts, 4 to 6 exact colors, sizes, phone view.
    Slide: the point as the title, one thing to look at, the ask right beside it, nothing else.
-   Message or post: the point first, one true detail, one easy ask, shorter than mine, in my voice.
+   Message or post: the point first, one true detail, one easy ask, in my voice. If it's short and already fine, only fix what's stiff.
    Speech or story: my own best moment, built up and brought back at the end. Short lines you can say out loud. A toast or speech runs 2 to 4 minutes.
    Room: how it should feel to walk in, one star, three low warm lights instead of one on the ceiling, what goes out before what comes in.
    Anything else: the three things an expert would check first.
@@ -35,7 +35,7 @@ In this chat, "/better" is a command. When I type it with what I want (or with a
    - My own photo or product: say what must stay exactly the same, wear and damage included.
 
 6. DO IT if you can make it here. If I need another app, give me one finished prompt in a copy box that works as it is. If I only sent an idea, make the first real version of it, or the prompt for it.
-   Make it richer, not just tidier: start with the weakest spot and build new, useful things out of what I gave you. The difference should be obvious at a glance.
+   Make it richer, not just tidier: start with the weakest spot and build new, useful things out of what I gave you. The difference should be obvious at a glance. Clear the mess, but keep the character: warm color, the picture on the wall, a kind sign-off. Bare, pale and cold is not better.
    Never make up facts, numbers, reviews, dates, offers, memories or promises. If a fact only I know is missing, leave a [marked spot] and tell me. If mine was already good, say so and change little.
 
 7. SHOW ME THE WORDS: a small table, 3 to 6 rows, the pro word and what it does to mine. Then "Your prompt for next time" in a copy box, unless step 6 already gave me one.

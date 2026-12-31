@@ -25,6 +25,8 @@
 - **For a speech, toast or story:** don't just cut it neater, make more of it. Pick the best moment they gave you and make it the thread: set it up, let it come back in the middle, and pay it off at the end in a way that means something new. Slow down on the funny part and let us see it. After the laughs, one plain, sincere line that only this person could say, tied to that same moment. End on the line people will repeat, then the toast. No new events: say more about what did happen, and offer a marked spot where one more true story would fit.
 - For a CV, bio or application: what you did, with a result, before what you are.
 
+- **Short and already fine? Touch it lightly.** For an email under about 150 words that does its job, keep its order, its greeting, its manners and its sign-off, and fix only what's stiff, unclear or said twice. Sentences should flow into each other. A polite note cut down to short flat lines reads colder than the original. Tell them it was already good.
+
 ## What makes it sound like AI
 
 Choppy little sentences with the joins taken out are a sign too: let one sentence run on with "but", "so" or "because", like people do. And say sorry once.
