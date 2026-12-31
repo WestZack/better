@@ -6,6 +6,8 @@
 - **Humanizer** by blader, github.com/blader/humanizer, MIT. The signs that make text sound like AI.
 - **Frontend Design** by Anthropic, github.com/anthropics/skills. The looks that give away an untouched AI page, planning before code, one bold choice.
 - **Prompt Master** by Nidhin Joseph Nelson, github.com/nidhinjs/prompt-master, MIT. A small limit on questions.
+- **Impeccable** by Paul Bakaus, github.com/pbakaus/impeccable. Steering a result with one word, like "bolder".
+- **Feature Research** by VladPolyakov-art, github.com/VladPolyakov-art/feature-research, MIT. Looking at what the best apps of a kind do before building.
 - The official prompting guides from OpenAI (images), Google (Nano Banana, Veo), Kling and ByteDance (Seedance).
 - The games page leans on public advice from people who make games: Maddy Thorson on how Celeste forgives the player, and game feel checklists shared by the Godot and Unity communities.
 

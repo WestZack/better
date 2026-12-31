@@ -4,7 +4,7 @@
 
 1. **Where it's seen and from how far.** A phone, a wall two meters away, a hand at a table. That decides every size below.
 2. **The one thing they must walk away with.** For an event: what, when, where. For a menu: the dish the place is proud of. For a sign: the arrow.
-3. **The big idea.** One picture that joins the two things only this page joins: a bake sale for a playground is a playground made of cake. If the picture would fit any bake sale, keep looking.
+3. **The big idea.** One picture that joins the two things only this page joins: an outdoor film night at the library is a screen held up by open books. If the picture would fit any film night, keep looking.
 4. **Where the words live.** The strongest pages put the facts inside the picture (the date on a layer of the cake), not in a box under it.
 5. **Reading order, in three steps:** from across the room, from arm's length, up close. Big, middle, small, with a clear jump between them, each about twice the last.
 6. **The world it comes from.** Take the color, pattern and lettering from something real there: papel picado, a market sign, a school noticeboard, an oilcloth. Two or three strong colors, used everywhere.

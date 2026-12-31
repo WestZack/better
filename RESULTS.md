@@ -2,9 +2,39 @@
 
 We gave the same starting point to an AI twice: once with a plain "make it better", once with /better. Three tries each. Then the results were shuffled and a judge picked the best without knowing which was which.
 
-**Please read this first:** the judges and the makers were all Claude, not people. The pictures were made with GPT Image 2.6. The starting photos and businesses were made up for the test. So this is a good sign, not proof. Try it on your own thing and see.
+**Please read this first:** everywhere on this page, the judges and the makers were all Claude, not people. The pictures were made with GPT Image 2.6. The starting photos and businesses were made up for the test. So this is a good sign, not proof. Try it on your own thing and see.
 
-## Everyday things (December 31, 2026, the newest)
+## The newest version (December 31, 2026)
+
+We tried to make /better better by testing it over and over. Change something, make the same jobs with and without the change, let judges compare them blind, keep it only if it wins. About 200 results on 18 different jobs: messages, scripts, listings, slides, posters, websites, small apps and small games.
+
+**The final check** used seven jobs that none of the changes were based on, three tries each. Two or three judges per try, so 54 comparisons. They used the apps and played the games.
+
+| What we made better | This version against plain | This version against the one before |
+|---|---|---|
+| Website for a piano teacher | **6 ahead**, 0 behind | **4 ahead**, 2 behind |
+| Bill splitting app | **6 ahead**, 0 behind | **4 ahead**, 1 tie, 1 behind |
+| Brick breaker game | **6 ahead**, 0 behind | 2 ahead, 2 ties, 2 behind |
+| Fun run poster | **8 ahead**, 1 behind | 3 ahead, **6 behind** |
+| Toast, shop listing, customer reply | **14 ahead**, 3 ties, 10 behind | **23 ahead**, 4 behind |
+| **All 54** | **40 ahead**, 3 ties, 11 behind | **36 ahead**, 3 ties, 15 behind |
+
+We also made four pictures once each with all three (a lighthouse, a bowl of ramen, a dog, a cake). Three judges put this version ahead of plain 11 times out of 12, and first on the ramen, the dog and the cake. The lighthouse was better with the version before. Pictures sometimes get props nobody asked for, like two extra lemons next to the cake.
+
+What we learned:
+
+- **Shorter instructions won.** The main page went from about 2,750 words to about 1,130. Too many rules made the results careful and crowded.
+- **Your own idea first, rules second.** It now makes a first version freely, then checks it against what a pro would decide.
+- **For apps, looking at what people love in the best ones helps.** In a small test, two travel apps made that way came first and second of six with both judges.
+- **It leaves fewer blanks.** People want something they can send as it is.
+- **What we threw out:** new photo rules that made pictures too dark, new flyer rules that made them crowded, and a "don't touch much" rule that was too shy.
+- The first replies (the guess and the two questions) were picked over the older ones 16 times out of 24.
+
+**The paste version** was tested on five of the same jobs, two tries, three judges. The new one was ahead of the old one 20 times, tied once and behind 9 times. Against plain it was 19 ahead, 1 tie, 10 behind. That was with Claude, not ChatGPT.
+
+Most of this was made by a smaller Claude model (Sonnet). With the bigger one (Opus) it's closer: 10 ahead of plain, 2 ties, 6 behind.
+
+## Everyday things (December 31, 2026, the version before)
 
 Two tries each, two Claude judges, names hidden. So each line is out of 4: how often /better was put ahead of plain "make it better".
 
@@ -79,7 +109,9 @@ The mug pictures came out washed out, so that rule was changed.
 
 ## Not tested
 
-- The rules for photos and short messages, added after those tests: clear the mess but keep the warmth, the color and the place, and only touch short text lightly. Before that, /better could strip a photo of something for sale down to a blank wall, and some people will like the plain version more.
+- Video, rooms and 3D scenes with the newest version.
+- One line changed after the final check: a toast can now run 1 to 4 minutes, as long as the true stories carry it, instead of 2 to 4.
+- One-word follow-ups like "bolder" with the newest version.
 - The page for finished video edits, added after these tests. It comes from using /better on one real reel and writing down what it missed.
-- The paste version inside ChatGPT itself. One Claude helper tried it on three small asks.
+- The paste version inside ChatGPT itself. We only tried it with Claude.
 - Typing `/better` in the normal Claude app. If nothing happens there, type "use better" and what you want.

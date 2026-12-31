@@ -18,7 +18,7 @@ It works on anything: photos, thumbnails, websites, apps, games, flyers, menus, 
 
 ![A bake sale flyer and a restaurant menu: before, plain make it better, and /better](examples/flyer-menu.jpg)
 
-Each one is a first try: same starting point, and for the /better column we only typed the ask and then "go". Every ask was run three times (the flyer and menu twice), and we picked the best looking /better result to show, next to the plain result from the same round. The photos, businesses and people are made up for the test.
+These were made with the version from December 30 and 31. Each one is a first try: same starting point, and for the /better column we only typed the ask and then "go". Every ask was run three times (the flyer and menu twice), and we picked the best looking /better result to show, next to the plain result from the same round. The photos, businesses and people are made up for the test.
 
 **[See the exact prompts behind each one](examples/PROMPTS.md)**
 
@@ -51,16 +51,19 @@ Open **[PASTE-PROMPT.md](PASTE-PROMPT.md)**, copy the box, and paste it at the s
 /better make this photo better, i'm selling my couch on facebook marketplace
 ```
 
-1. **It works out exactly what you have.** Not "a game", but "a pixel art platformer you play in short tries". It looks at yours, and at what the best ones of that kind do.
+1. **It works out exactly what you have.** Not "a game", but "a pixel art platformer you play in short tries". It looks at yours, at what people love about the best ones of that kind, and at what yours is missing.
 2. **It guesses what you mean by better**, in plain words, so you can tell it when it's wrong.
 3. **It asks two quick questions** about your thing. Answer with letters, or say `go` and it uses its guesses.
 4. **It does it**, or writes you a finished prompt if you need another app.
 5. **It hands you the words**: what a pro calls each change, and the prompt for next time.
 
-Here's [the real first reply for the couch](examples/couch-chat.md).
+Here's [a real first reply, for the couch](examples/couch-chat.md), from an earlier version.
+
+Not quite there? Send one word back, like `bolder`, `calmer` or `more real`, and it turns just that.
 
 More to try:
 
+- `/better i'm making a travel app, make it better`
 - `/better make my game better` in your game's folder
 - `/better make my youtube thumbnail better` with the picture
 - `/better this website looks cheap` with a link or the files
@@ -69,7 +72,14 @@ More to try:
 
 ## Is it actually better?
 
-In blind tests it came out ahead of plain "make it better" in **20 of 21** tries. The judges were Claude too, not people, so call it a good sign, not proof. It lost on a short email that was already fine. The first draft of this version lost as well, and that's in there too. On six more everyday things (a flyer, a menu, a resume, a workout plan, a video script and a shop listing) it won everything except the resume. We changed the resume rules, and they won on two new resumes, mostly by a little. After the first tests we also changed some rules, because it sometimes tidied so hard that a photo or a message lost its warmth. Those photo and email rules haven't been judged yet.
+We took jobs /better had never been practiced on: a birthday toast, a hot sauce listing, a reply to an upset customer, a fun run poster, a piano teacher's website, a bill splitting app and a brick breaker game. Each was made with plain "make it better", with the /better before this one, and with this one. Then judges compared them without knowing which was which, and used the apps and played the games.
+
+| Judges put this /better | Ahead | Tie | Behind |
+|---|---|---|---|
+| against plain "make it better" | **40** | 3 | 11 |
+| against the /better before it | **36** | 3 | 15 |
+
+It won every time on the website, the app and the game. On short writing it's closer: 14 ahead, 3 ties, 10 behind. The judges were Claude too, not people, so call it a good sign, not proof.
 
 **[All the results, losses included](RESULTS.md)**
 
